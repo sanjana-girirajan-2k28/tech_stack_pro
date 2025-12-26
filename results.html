@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tech Stack Recommendation - TechStack Pro</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <i class="fas fa-microchip"></i> TechStack Pro
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="categories.html">New Recommendation</a>
+    <a href="analyzer.html">Analyze Repo</a>
+  </nav>
+</header>
+
+<main class="results-main">
+
+  <div class="results-header">
+    <h1 id="results-title">Tech Stack Recommendation</h1>
+    <p class="results-subtitle">Your personalized technology selection</p>
+  </div>
+
+  <section class="metrics-section">
+    <div class="metric-card">
+      <div class="metric-icon">
+        <i class="fas fa-folder-open"></i>
+      </div>
+      <div class="metric-content">
+        <p class="metric-label">Project Category</p>
+        <p class="metric-value" id="metric-category">-</p>
+      </div>
+    </div>
+
+    <div class="metric-card">
+      <div class="metric-icon">
+        <i class="fas fa-chart-line"></i>
+      </div>
+      <div class="metric-content">
+        <p class="metric-label">Project Scale</p>
+        <p class="metric-value" id="metric-scale">-</p>
+      </div>
+    </div>
+
+    <div class="metric-card">
+      <div class="metric-icon">
+        <i class="fas fa-wallet"></i>
+      </div>
+      <div class="metric-content">
+        <p class="metric-label">Budget Level</p>
+        <p class="metric-value" id="metric-budget">-</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="recommended-stack-section">
+    <h2><i class="fas fa-layer-group"></i> Recommended Tech Stack</h2>
+    <p class="section-subtitle">Hand-picked technologies for your project needs</p>
+    <div id="tech-stack-breakdown" class="tech-stack-grid"></div>
+  </section>
+
+  <section class="roadmap-section">
+    <h2><i class="fas fa-map"></i> Implementation Roadmap</h2>
+    <p class="section-subtitle">Step-by-step guide to build your project</p>
+    <div id="roadmap-container"></div>
+  </section>
+
+  <section class="cta-section">
+    <div class="cta-content">
+      <h3>Ready to Get Started?</h3>
+      <p>Use this tech stack to build your next project or explore other recommendations.</p>
+      <div class="cta-buttons">
+        <a href="categories.html" class="btn btn-primary">
+          <i class="fas fa-plus"></i> New Recommendation
+        </a>
+        <a href="analyzer.html" class="btn btn-secondary">
+          <i class="fas fa-code-branch"></i> Analyze Repository
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2024 TechStack Pro. All rights reserved.</p>
+</footer>
+
+<script type="module" src="results.mjs"></script>
+</body>
+</html>

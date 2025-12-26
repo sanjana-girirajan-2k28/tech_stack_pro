@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechStack Builder - Requirements</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <i class="fas fa-microchip"></i> TechStack Pro
+        </div>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="categories.html" class="active">Start Building</a>
+            <a href="analyzer.html">Analyze Repo</a>
+        </nav>
+    </header>
+
+    <main class="categories-main">
+        <section class="input-form-section">
+            <h2>Define Your Project Blueprint</h2>
+            <p>Tell us about your vision, scale, and budget to get a tailored recommendation.</p>
+
+            <form id="project-requirements-form" class="form-container">
+                <div class="input-group">
+                    <label for="project-type"><i class="fas fa-project-diagram"></i> Project Title</label>
+                    <input type="text" id="project-type" placeholder="e.g., Enterprise CRM, Mobile Fitness App" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="project-description"><i class="fas fa-file-alt"></i> Brief Project Description</label>
+                    <textarea id="project-description" rows="3" placeholder="Describe main features, audience, and requirements (e.g., high traffic, real-time data)"></textarea>
+                </div>
+
+                <div class="category-selection">
+                    <label> <i class="fas fa-cubes"></i> Primary Category</label>
+                    <div class="category-grid" id="category-grid">
+                        </div>
+                </div>
+
+                <div class="input-group">
+                    <label for="project-scale"><i class="fas fa-chart-bar"></i> Scale / Complexity</label>
+                    <select id="project-scale" required>
+                        <option value="" disabled selected>Select the project scale</option>
+                        <option value="beginner">Beginner (MVP, Learning Project)</option>
+                        <option value="intermediate">Intermediate (Mid-size, Moderate Traffic)</option>
+                        <option value="advanced">Advanced (Enterprise, High Scalability)</option>
+                    </select>
+                </div>
+                
+                <div class="input-group">
+                    <label for="budget-range"><i class="fas fa-money-bill-wave"></i> Budget Range</label>
+                    <select id="budget-range" required>
+                        <option value="" disabled selected>Select your budget constraint</option>
+                        <option value="low">Low (Free/Open Source tools)</option>
+                        <option value="medium">Medium (Semi-professional/PaaS)</option>
+                        <option value="high">High (Enterprise-grade/Managed Services)</option>
+                    </select>
+                </div>
+
+                <button type="submit" id="generate-stack-btn" class="cta-button">
+                    <i class="fas fa-robot"></i> Generate Tech Stack
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 TechStack Pro. All rights reserved.</p>
+    </footer>
+
+    <script type="module" src="categories.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Repository Analysis - TechStack Pro</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <i class="fas fa-microchip"></i> TechStack Pro
+  </div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="categories.html">Start Building</a>
+    <a href="analyzer.html" class="active">Analyze Repo</a>
+  </nav>
+</header>
+
+<main class="results-main">
+
+  <div class="results-header">
+    <h1><i class="fab fa-github"></i> Repository Analysis</h1>
+    <p class="results-subtitle" id="repo-url-header">Analyzing your repository...</p>
+  </div>
+
+  <section class="repo-overview-section">
+    <div class="repo-info-card">
+      <div class="repo-icon">
+        <i class="fas fa-code-branch"></i>
+      </div>
+      <div class="repo-details">
+        <h3 id="repo-name">Repository</h3>
+        <a id="repo-url-link" href="#" target="_blank" class="repo-url">View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="repo-stats-section">
+    <div class="stat-card">
+      <div class="stat-icon">
+        <i class="fas fa-star"></i>
+      </div>
+      <div class="stat-info">
+        <p class="stat-label">Stars</p>
+        <p class="stat-value" id="repo-stars">0</p>
+      </div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-icon">
+        <i class="fas fa-code"></i>
+      </div>
+      <div class="stat-info">
+        <p class="stat-label">Language</p>
+        <p class="stat-value" id="repo-language">Unknown</p>
+      </div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-icon">
+        <i class="fas fa-code-fork"></i>
+      </div>
+      <div class="stat-info">
+        <p class="stat-label">Forks</p>
+        <p class="stat-value" id="repo-forks">0</p>
+      </div>
+    </div>
+
+    <div class="stat-card">
+      <div class="stat-icon">
+        <i class="fas fa-gauge"></i>
+      </div>
+      <div class="stat-info">
+        <p class="stat-label">Quality Score</p>
+        <p class="stat-value" id="score">0%</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="tech-detected-section">
+    <h2><i class="fas fa-layer-group"></i> Detected Technologies</h2>
+    <p class="section-subtitle">Primary technologies found in this repository</p>
+    <div class="tech-detected-grid" id="detected-stack"></div>
+  </section>
+
+  <section class="suggestions-section">
+    <h2><i class="fas fa-lightbulb"></i> Improvement Suggestions</h2>
+    <p class="section-subtitle">Recommendations to enhance your repository</p>
+    <div class="suggestions-list" id="suggestions"></div>
+  </section>
+
+  <section class="cta-section">
+    <div class="cta-content">
+      <h3>Want to explore more?</h3>
+      <p>Analyze another repository or get tech stack recommendations for your next project.</p>
+      <div class="cta-buttons">
+        <a href="analyzer.html" class="btn btn-primary">
+          <i class="fas fa-search"></i> Analyze Another Repo
+        </a>
+        <a href="categories.html" class="btn btn-secondary">
+          <i class="fas fa-plus"></i> Get Recommendations
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; 2024 TechStack Pro. All rights reserved.</p>
+</footer>
+
+<script type="module" src="analyzer-results.mjs"></script>
+</body>
+</html>
